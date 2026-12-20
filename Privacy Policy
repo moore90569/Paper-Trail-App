@@ -1,0 +1,39 @@
+Papertrail privacy policy
+20 Dec 2026 · @Jason
+Last updated: 20 December 2026
+Papertrail: Receipt Capture (“Papertrail”) does not collect any personal information. Your receipts stay on your devices and in your own iCloud account, where we can’t see them. This policy explains what the app stores, where, and the permissions it asks for. It is published by [Developer name] (“we”, “us”).
+Draft for review. Replace the bracketed placeholders and have the final text checked before you publish it. It is not legal advice.
+What the app stores and where
+Everything you enter is stored on your device. If you’re signed in to iCloud, it also syncs to your private iCloud account so it appears on your other Apple devices.
+Information	Where it’s kept	Who can see it
+Receipt images and the text read from them	Your device; your private iCloud database	You
+Receipt details: merchant, date, amounts, GST, currency, notes, status	Your device; your private iCloud database	You
+Entities and cost centers, including any ABN or reference you add	Your device; your private iCloud database	You
+Settings: claimant name, home currency, GST rate	Your device; your iCloud settings storage	You
+Receipt text is read on your device using Apple’s built-in text recognition and, where available, Apple’s on-device language model. None of it is sent to us or to any other service for processing.
+iCloud data is held by Apple under its privacy policy. We have no access to your iCloud account or anything in it.
+Permissions the app uses
+The app only uses each permission when you choose a feature that needs it.
+• Camera (iPhone and iPad). Used only while you scan a receipt. You can turn it off in Settings and import photos or files instead.
+• Photos. You pick photos with Apple’s photo picker. The app receives only the photos you select, not your library.
+• Files. On iPhone and iPad you choose files in the Files picker. On the Mac you drop files onto the window or choose them in a file dialog. The app reads only the files you give it, and saves claim reports only where you choose.
+• iCloud and background updates. When something changes on another of your devices, Apple’s iCloud service sends the app a silent signal so it can fetch the change. These signals show nothing on screen and carry none of your receipt data.
+What we don’t do
+• We don’t run servers that receive your data, and the app has no account or sign-in.
+• We don’t use analytics, advertising, tracking or third-party SDKs.
+• We don’t sell, rent or share personal information with anyone.
+• We don’t track you across other apps or websites.
+The App Store may give us anonymous, combined figures such as download counts, and crash reports if you’ve chosen to share them with developers in your device settings. Apple controls this under its own policy, and it doesn’t include your receipts.
+Reports you share. When you export or share a PDF or CSV report, it goes to the app, person or place you choose, such as Mail, Messages or a folder. From then on that recipient’s or service’s privacy practices apply.
+Your choices
+• Keep it on one device. Turn off iCloud for Papertrail in your device’s iCloud settings, and new receipts stay on that device only.
+• Delete receipts. Deleting a receipt in the app removes it from every device signed in to your iCloud account.
+• Delete everything. Delete the app from your devices. To remove the synced copy, go to your Apple Account’s iCloud storage settings, open Papertrail and choose Delete Data.
+• Change permissions. Camera and Photos access can be changed at any time in your device’s Settings or System Settings.
+Because we hold no personal information about you, there is nothing for us to access, correct or delete on your behalf. You have full control of your data in the app and in iCloud.
+Children
+Papertrail is a work tool for adults and isn’t directed at children. It collects no information from anyone, including children.
+Changes to this policy
+If we change how the app handles information, we’ll update this policy and the date at the top. We’ll tell you in the app before any change that would mean collecting personal information.
+Contact
+Privacy questions: jmooreiosdev@gmail.com.
